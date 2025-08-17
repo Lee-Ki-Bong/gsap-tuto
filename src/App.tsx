@@ -6,8 +6,8 @@ gsap.registerPlugin(ScrollTrigger, SplitText)
 function App() {
 
   return (
-    <div>
-      App
+    <div className='text-3xl text-indigo-300'>
+      Hello, GSAP!
     </div>
   )
 }
